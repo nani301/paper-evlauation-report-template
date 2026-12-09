@@ -1,0 +1,455 @@
+{
+  "bundle": {
+    "attemptId": "synthetic",
+    "bundleVersion": "v1",
+    "modelId": "prebuilt-layout",
+    "pageIds": [
+      "page3"
+    ],
+    "records": [
+      {
+        "id": "p1:word:0",
+        "kind": "word",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.165,
+            0.2
+          ],
+          [
+            0.21,
+            0.2
+          ],
+          [
+            0.21,
+            0.225
+          ],
+          [
+            0.165,
+            0.225
+          ]
+        ],
+        "owner": "Q7",
+        "answerRegionId": "q7-top",
+        "text": "Seabed",
+        "spans": [
+          {
+            "offset": 6,
+            "length": 6
+          }
+        ],
+        "confidence": 0.95,
+        "source": "azure"
+      },
+      {
+        "id": "p1:line:0",
+        "kind": "line",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.08,
+            0.045
+          ],
+          [
+            0.3,
+            0.045
+          ],
+          [
+            0.3,
+            0.07
+          ],
+          [
+            0.08,
+            0.07
+          ]
+        ],
+        "owner": "Q7",
+        "answerRegionId": "q7-top",
+        "text": "Intro",
+        "spans": [
+          {
+            "offset": 0,
+            "length": 5
+          }
+        ],
+        "confidence": null,
+        "source": "azure"
+      },
+      {
+        "id": "p1:line:1",
+        "kind": "line",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.16,
+            0.2
+          ],
+          [
+            0.32,
+            0.2
+          ],
+          [
+            0.32,
+            0.225
+          ],
+          [
+            0.16,
+            0.225
+          ]
+        ],
+        "owner": "Q7",
+        "answerRegionId": "q7-top",
+        "text": "Seabed rises",
+        "spans": [],
+        "confidence": null,
+        "source": "azure"
+      },
+      {
+        "id": "p1:line:2",
+        "kind": "line",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.4,
+            0.2
+          ],
+          [
+            0.57,
+            0.2
+          ],
+          [
+            0.57,
+            0.225
+          ],
+          [
+            0.4,
+            0.225
+          ]
+        ],
+        "owner": "Q7",
+        "answerRegionId": "q7-top",
+        "text": "Water displaced",
+        "spans": [],
+        "confidence": null,
+        "source": "azure"
+      },
+      {
+        "id": "p1:line:3",
+        "kind": "line",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.66,
+            0.2
+          ],
+          [
+            0.76,
+            0.2
+          ],
+          [
+            0.76,
+            0.225
+          ],
+          [
+            0.66,
+            0.225
+          ]
+        ],
+        "owner": "Q7",
+        "answerRegionId": "q7-top",
+        "text": "Waves",
+        "spans": [],
+        "confidence": null,
+        "source": "azure"
+      },
+      {
+        "id": "p1:line:4",
+        "kind": "line",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.08,
+            0.645
+          ],
+          [
+            0.32,
+            0.645
+          ],
+          [
+            0.32,
+            0.67
+          ],
+          [
+            0.08,
+            0.67
+          ]
+        ],
+        "owner": "Q8",
+        "answerRegionId": "q8-bottom",
+        "text": "Unrelated Q8 line",
+        "spans": [],
+        "confidence": null,
+        "source": "azure"
+      },
+      {
+        "id": "paragraph:0:0",
+        "kind": "paragraph",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.08,
+            0.045
+          ],
+          [
+            0.3,
+            0.045
+          ],
+          [
+            0.3,
+            0.07
+          ],
+          [
+            0.08,
+            0.07
+          ]
+        ],
+        "owner": "Q7",
+        "answerRegionId": "q7-top",
+        "role": "sectionHeading",
+        "text": "Intro",
+        "caption": "",
+        "spans": [],
+        "source": "azure"
+      },
+      {
+        "id": "figure:0:0",
+        "kind": "figure",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.1,
+            0.14
+          ],
+          [
+            0.83,
+            0.14
+          ],
+          [
+            0.83,
+            0.32
+          ],
+          [
+            0.1,
+            0.32
+          ]
+        ],
+        "owner": "Q7",
+        "answerRegionId": "q7-top",
+        "role": null,
+        "text": "",
+        "caption": "",
+        "spans": [],
+        "source": "azure"
+      },
+      {
+        "id": "table:0:0",
+        "kind": "table",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.09,
+            0.73
+          ],
+          [
+            0.49,
+            0.73
+          ],
+          [
+            0.49,
+            0.87
+          ],
+          [
+            0.09,
+            0.87
+          ]
+        ],
+        "owner": "Q8",
+        "answerRegionId": "q8-bottom",
+        "role": null,
+        "text": "",
+        "caption": "",
+        "spans": [],
+        "source": "azure"
+      },
+      {
+        "id": "table:0:cell:0:0",
+        "kind": "cell",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.09,
+            0.73
+          ],
+          [
+            0.24,
+            0.73
+          ],
+          [
+            0.24,
+            0.76
+          ],
+          [
+            0.09,
+            0.76
+          ]
+        ],
+        "owner": "Q8",
+        "answerRegionId": "q8-bottom",
+        "row": 0,
+        "column": 0,
+        "rowSpan": 1,
+        "colSpan": 1,
+        "text": "Q8 header",
+        "spans": [],
+        "source": "azure"
+      }
+    ],
+    "issues": [],
+    "sectionCandidates": []
+  },
+  "answer": {
+    "attemptId": "synthetic",
+    "answerId": "Q7",
+    "bundleVersion": "v1",
+    "transcript": [
+      {
+        "id": "p1:line:0",
+        "text": "Intro",
+        "source": "azure_candidate"
+      }
+    ],
+    "layout": [
+      {
+        "id": "paragraph:0:0",
+        "kind": "paragraph",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.08,
+            0.045
+          ],
+          [
+            0.3,
+            0.045
+          ],
+          [
+            0.3,
+            0.07
+          ],
+          [
+            0.08,
+            0.07
+          ]
+        ],
+        "owner": "Q7",
+        "answerRegionId": "q7-top",
+        "role": "sectionHeading",
+        "text": "Intro",
+        "caption": "",
+        "spans": [],
+        "source": "azure"
+      },
+      {
+        "id": "figure:0:0",
+        "kind": "figure",
+        "pageId": "page3",
+        "polygon": [
+          [
+            0.1,
+            0.14
+          ],
+          [
+            0.83,
+            0.14
+          ],
+          [
+            0.83,
+            0.32
+          ],
+          [
+            0.1,
+            0.32
+          ]
+        ],
+        "owner": "Q7",
+        "answerRegionId": "q7-top",
+        "role": null,
+        "text": "",
+        "caption": "",
+        "spans": [],
+        "source": "azure"
+      }
+    ],
+    "visuals": [
+      {
+        "figureId": "figure:0:0",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Seabed rises",
+            "labelRef": "p1:line:1",
+            "status": "confirmed"
+          },
+          {
+            "id": "b",
+            "label": "Water displaced",
+            "labelRef": "p1:line:2",
+            "status": "confirmed"
+          },
+          {
+            "id": "c",
+            "label": "Waves",
+            "labelRef": "p1:line:3",
+            "status": "confirmed"
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "b",
+            "polygon": [
+              [
+                0.33,
+                0.2
+              ],
+              [
+                0.39,
+                0.2
+              ],
+              [
+                0.39,
+                0.23
+              ],
+              [
+                0.33,
+                0.23
+              ]
+            ],
+            "status": "confirmed",
+            "reviewerId": "fixture-reviewer"
+          },
+          {
+            "candidateEndpoints": [
+              "b",
+              "c"
+            ],
+            "status": "needs_confirmation"
+          }
+        ]
+      }
+    ],
+    "issues": [],
+    "unresolved": [],
+    "canJudgeAbsence": false
+  }
+}
